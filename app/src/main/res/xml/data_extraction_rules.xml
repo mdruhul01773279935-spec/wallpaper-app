@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Backup user preferences and favorites -->
+        <include domain="sharedpref" path="." />
+        <include domain="database" path="wallpaper_database.db" />
+        <!-- Exclude cache and temporary files -->
+        <exclude domain="external_files" path="cache/" />
+        <exclude domain="external_files" path="temp/" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="sharedpref" path="." />
+        <include domain="database" path="wallpaper_database.db" />
+    </device-transfer>
+</data-extraction-rules>
